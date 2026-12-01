@@ -172,7 +172,7 @@ unkernel boots Linux to a shell in under a second, in a browser tab or from Node
 - [unkernel_beam](https://github.com/benoitc/unkernel_beam) - Boots unkernel on erlang_wasm, the BEAM's WebAssembly runtime, with a terminal.
 - [unkernel-linux-react](https://github.com/sunwu51/unkernel-linux-react) - Linux as a React component, with OPFS persistence and Wisp networking.
 - [unkernel_native](https://github.com/arizkami/unkernel_native) - Runs the kernel natively on Windows with an SDL3 display.
-- [unkernel-rs](https://github.com/NJannasch/unkernel-rs) - A native Rust and Wasmtime host library and CLI, with no Node, JSPI or KVM.
+- [unkernel-rs](https://github.com/NJannasch/unkernel-rs) - A native Rust and Wasmtime host library, CLI, Python SDK and MCP server with CoW branching, port forwarding and VMI TLS inspection, with no Node, JSPI or KVM ([PyPI](https://pypi.org/project/unkernel-rs/), [crates.io](https://crates.io/crates/unkernel-rs)).
 - [Unkernel Shell SDK](https://github.com/r33drichards/unkernel-shell-sdk) - A Rust and UniFFI SDK for snapshotable Bash sessions.
 
 ## Kernels, images and GPU
