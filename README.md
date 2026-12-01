@@ -165,6 +165,7 @@ unkernel boots Linux to a shell in under a second, in a browser tab or from Node
 
 ## Libraries and runtimes
 
+- [cryosleep](https://github.com/lukeed/cryosleep) - Freezes a running machine into an encrypted link and resumes it elsewhere, with device moves, shared sessions over WebRTC and a GitHub Action that gives each pull request a running machine ([demo](https://cryosleep.dev/)).
 - [Jaunt](https://github.com/jauntsh/jaunt) - Checkpoint a running machine and resume it from a link in another tab, on another device or in the cloud ([demo](https://www.jaunt.sh/)).
 - [omarchy-canvas](https://github.com/CJavierSaldana/omarchy-canvas) - A reusable unkernel display component, shown running the Omarchy desktop.
 - [Roomette](https://github.com/adrianliechti/roomette) - Runs a Linux guest inside a Go process with no cgo, hypervisor or helper process (formerly go-unkernel).
