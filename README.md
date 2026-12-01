@@ -77,6 +77,7 @@ unkernel boots Linux to a shell in under a second, in a browser tab or from Node
 - [tabdroid](https://github.com/zxyty/tabdroid) - Android 12 booting in a browser tab, with an AI agent that operates it.
 - [trynix](https://github.com/fzakaria/trynix) - Boot anything nixpkgs has ever shipped in your browser, GUI apps included ([site](https://trynix.dev/)).
 - [undroid](https://github.com/amersh-io/undroid) - Android 13 in a browser tab through Waydroid on unkernel (README in Korean).
+- [Undroid](https://undroid.dev/) - Android 13 (LineageOS 20) in a browser tab that installs arm64 APKs dropped onto it, with WebGL 2 rendering, separate from the undroid above.
 - [unkernelos](https://github.com/TheSamLePirate/unkernelos) - A graphical Linux desktop and AI coding studio.
 - [vibeOS](https://github.com/caffeinum/vibeOS) - An AI-native desktop where every window is written on demand, with an experimental unkernel engine.
 - [WibWob-DOS](https://github.com/j-greig/wibandwob-dos-tvision) - A Turbo Vision "symbient" OS that boots as unkernel's user space.
