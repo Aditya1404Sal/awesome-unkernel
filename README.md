@@ -38,6 +38,8 @@ unkernel boots Linux to a shell in under a second, in a browser tab or from Node
 - [bocal](https://github.com/benoitpetit/bocal) - Disposable Alpine workspaces on unkernel, driven from a CLI or any MCP client.
 - [compute-backend-unkernel](https://github.com/egao1980/compute-backend-unkernel) - A fallback sandbox backend for compute-protocol that runs SBCL in unkernel under Node.
 - [do-linux-agent](https://github.com/ChakshuGautam/do-linux-agent) - A Claude coding agent and its own Linux VM, together in one Cloudflare Durable Object.
+- [dsh-browser](https://github.com/hrz6976/dsh-browser) - DeepSeek Harness's web profile as a browser app, with ripgrep, shell tools and Git run in Alpine on unkernel ([demo](https://dsh.1919114.xyz/)).
+- [DSH in Browser](https://github.com/xiaosuawa/dsh-in-browser) - The official DeepSeek Harness in a browser tab, unchanged, with its JavaScript in Web Workers and its system calls in unkernel ([demo](https://dsh-in-browser.xiaosu.icu/)).
 - [durable-linux-code-mode](https://github.com/DaveDushi/durable-linux-code-mode) - Pi Durable's code mode with a whole unkernel Alpine VM as its sandbox.
 - [hermes-unkernel-plugin](https://github.com/khayyamsaleem/hermes-unkernel-plugin) - An unkernel terminal backend for Hermes Agent.
 - [HermitUI](https://github.com/moooff/HermitUI) - A private, single-file LLM chat in the browser whose agent runs commands in a Linux guest.
@@ -46,9 +48,11 @@ unkernel boots Linux to a shell in under a second, in a browser tab or from Node
 - [peerd](https://github.com/NotASithLord/peerd) - A browser-native agent harness that drives your tabs and runs its WebAssembly Linux VMs on unkernel ([site](https://peerd.ai/)).
 - [rs-agent-sandbox](https://github.com/edgflow/rs-agent-sandbox) - An agent sandbox in Rust with a DNS allowlist, limits and an audit log, built one lesson per Git tag.
 - [seed](https://github.com/vivekhaldar/seed) - The smallest starting point an agent can grow from, runnable in a browser tab with nothing installed.
+- [ShadowClaw](https://github.com/xt-ml/shadow-claw) - A multi-runtime AI assistant whose in-browser shell runs Alpine on unkernel by default, with v86 as a fallback ([site](https://xt-ml.github.io/shadow-claw/)).
 - [SUSI Builder](https://github.com/susiai/susi_builder_web) - A browser workstation for agentic coding with local models, with a console on an unkernel Debian guest.
 - [tablins](https://github.com/baronunread/tablins) - A team of bots living in a browser tab, each with its own files and shell.
 - [uncontainer](https://github.com/iddar/uncontainer) - Ephemeral Linux environments for CI, or one per Git worktree for coding agents ([site](https://uncontainer.dev/)).
+- [unkernel-claude-code](https://github.com/abhishekgahlot2/unkernel-claude-code) - Claude Code in a browser tab on unkernel, with Qwen3.5-2B on WebGPU answering its API calls instead of a cloud model.
 - [wasmcode](https://github.com/northcutted/wasmcode) - Claude Code and Codex in a Linux VM in a browser tab ([demo](https://northcutted.github.io/wasmcode/)).
 
 ## Containers and Kubernetes
@@ -70,14 +74,16 @@ unkernel boots Linux to a shell in under a second, in a browser tab or from Node
 - [EVE-OS in a tab](https://github.com/zededa/eve-browser) - An EVE-OS edge node in a browser tab, managed by ZEDEDA's orchestration service.
 - [Nerves in the browser](https://github.com/SteffenDE/nerves_system_unkernel) - An Elixir Nerves system for unkernel ([demo](https://steffende.github.io/nerves_system_unkernel/)).
 - [Neurodesktop Web](https://github.com/neurodesk/neurodesktop.wasm) - An experimental static Neurodesktop: arm64 Debian with LXDE on unkernel's virtio-gpu display.
+- [omajs](https://github.com/le-vlad/omajs) - Omarchy's unmodified packages, Hyprland included, on Arch Linux ARM in a browser tab ([demo](https://omajs.levlad.cc)).
 - [Omarchy in a tab](https://github.com/bjarneo/omarchy-web) - Omarchy (Arch Linux ARM with Hyprland) on virtio-gpu over WebGL2.
 - [online-linux](https://github.com/Ember2819/online-linux) - A Debian i3 desktop with Omarchy keybindings that boots instantly in the browser.
 - [Raspberry Pi OS for unkernel](https://github.com/gbraad-raspi/rpos-unkernel) - Raspberry Pi OS built to run on unkernel.
+- [RegrooveOS in a tab](https://github.com/rgrvmusic/rgos-unkernel) - RegrooveOS userspace and developer images booting their own systemd in a browser tab ([demo](http://os.rgrv.nl)).
 - [StrataOS](https://github.com/Maor-404/StrataOS) - A web OS with persistent ext4 storage and a WebAssembly package manager.
 - [tabdroid](https://github.com/zxyty/tabdroid) - Android 12 booting in a browser tab, with an AI agent that operates it.
 - [trynix](https://github.com/fzakaria/trynix) - Boot anything nixpkgs has ever shipped in your browser, GUI apps included ([site](https://trynix.dev/)).
 - [undroid](https://github.com/amersh-io/undroid) - Android 13 in a browser tab through Waydroid on unkernel (README in Korean).
-- [Undroid](https://undroid.dev/) - Android 13 (LineageOS 20) in a browser tab that installs arm64 APKs dropped onto it, with WebGL 2 rendering, separate from the undroid above.
+- [Undroid](https://github.com/PycKamil/undroid) - Android 13 (LineageOS 20) in a browser tab that installs arm64 APKs dropped onto it, with WebGL 2 rendering, separate from the undroid above ([demo](https://undroid.dev/)).
 - [unkernelos](https://github.com/TheSamLePirate/unkernelos) - A graphical Linux desktop and AI coding studio.
 - [vibeOS](https://github.com/caffeinum/vibeOS) - An AI-native desktop where every window is written on demand, with an experimental unkernel engine.
 - [WibWob-DOS](https://github.com/j-greig/wibandwob-dos-tvision) - A Turbo Vision "symbient" OS that boots as unkernel's user space.
@@ -85,52 +91,68 @@ unkernel boots Linux to a shell in under a second, in a browser tab or from Node
 ## Apps in the browser
 
 - [cc-compiler](https://github.com/TheDyXer/cc-compiler) - Real GCC and GDB in a browser tab, with breakpoints, watches and a console.
+- [drupal-unkernel](https://github.com/woldtwerk/drupal-unkernel) - Drupal CMS 2 on a static PHP 8.5 build, in a browser tab or Node.
 - [embed-ide](https://github.com/bernoussama/embed-ide) - An embedded development IDE that reaches boards over Web Serial and WebUSB.
 - [Emacs in the browser](https://github.com/gudzpoz/emacs.v86.js) - Emacs 31 on a custom Alpine image built with unkernel's guest tooling ([demo](https://play.emacsen.de/)).
 - [Flatfish](https://flatfish-ocr.vercel.app/) - A document intelligence workspace that runs OCR inference in a Debian ARM64 guest.
 - [FlopaLab](https://github.com/aifadetri/FlopaLab) - Flipper One in the browser, with FlipCTL, KDE Plasma and an isolated virtual network lab.
 - [Hyprland Inspector](https://github.com/itpropro/hyprland-inspector) - Inspect a Hyprland config with Hyprland itself running in the browser.
+- [keepalive](https://github.com/Cyberwael/keepalive) - A colony of digital organisms, each a real Linux process, evolving in a browser tab ([demo](https://cyberwael.github.io/keepalive/web/)).
 - [lamassu-dashboard](https://github.com/lamassuiot/lamassu-dashboard) - An IoT PKI dashboard with an experimental browser terminal for EST enrollment.
 - [Locksmith](https://github.com/orf/locksmith) - A PostgreSQL migration lock inspector whose web version runs PostgreSQL 13–18 client-side in a Web Worker.
 - [lp in the browser](https://github.com/johnmilley/lp-in-the-browser) - An unmodified PyQt5 desktop music player, on unkernel and wland.
+- [magento2-unkernel](https://github.com/nemke82/magento2-unkernel) - A Magento Open Source 2.4.8 store with nginx, PHP-FPM, MariaDB, Valkey and OpenSearch, in Node or one browser tab ([demo](https://magento2-unkernel.pages.dev)).
 - [minecode](https://github.com/chendesheng/minecode) - A native aarch64 TUI editor on a pty, with Ghostty as the terminal ([demo](https://chendesheng.github.io/minecode/)).
+- [mudsh_ai](https://github.com/gipapa/mudsh_ai) - A dungeon whose rooms are solved with Bash in an offline Linux VM ([demo](https://gipapa.github.io/mudsh_ai/)).
 - [RIDE for Dyalog APL](https://github.com/abrudz/ride-dyalog) - Dyalog's IDE, with the APL interpreter running in your browser.
 - [sh](https://github.com/banou26/sh) - A lightweight browser shell with Ghostty and WebVPN.
 - [Shiraz](https://github.com/spectre-oss/shiraz) - Runs Android apps without an Android image, with an in-browser APK runner ([demo](https://shiraz.foo/)).
 - [sidebyside](https://github.com/michidk/sidebyside) - Opens one URL in Firefox, Chromium, Epiphany and more at once, each a real browser in its own VM ([demo](https://michidk.github.io/sidebyside/)).
 - [tab-lab](https://github.com/vitaliiznak/tab-lab) - Linux in a tab with CUDA over WebGPU and an offline Rust toolchain ([demo](https://vitaliiznak.github.io/tab-lab/)).
 - [unaws](https://github.com/englishcompiler/unaws) - An AWS emulator in a browser tab, with working RDS and ElastiCache.
+- [unkernel-fun](https://github.com/davidgeller/unkernel-fun) - `ux`, a terminal catalog that installs and runs Linux programs, with network diagnostics that work over unkernel's network.
 - [unkernel-inception](https://github.com/pirate/unkernel-inception) - Runs unkernel inside Chromium inside unkernel, recursively, just for fun.
+- [Unkernel Linux](https://github.com/EziosWJ/ext-unkernel) - A GoDesk extension that runs a Linux guest with tabbed terminals, file and port panels and a persistent disk.
+- [unkernel-local-llm](https://github.com/tamoco-mocomoco/unkernel-local-llm) - A local LLM chat that runs llama.cpp in Debian on unkernel, with the model on WebGPU, in Japanese ([demo](https://tamoco-mocomoco.github.io/unkernel-local-llm/)).
 - [unkernel-nvim](https://github.com/VOD-Studio/unkernel-nvim) - Fullscreen Neovim in the browser.
 - [unkernel-tailcat](https://github.com/oaleynik/unkernel-tailcat) - Debian 13 with Ghostty and WireGuard networking, on Cloudflare Workers and R2.
+- [unplayground](https://github.com/anatolipr/unplayground) - A browser IDE prototype that runs `npm install` and builds in Alpine on unkernel ([demo](https://playground.scaffoldify.com/)).
 - [unslidev](https://github.com/yuvalkarif/unslidev) - An online Slidev editor running the real Slidev dev server.
 - [unsteam](https://github.com/gipapa/unsteam) - Glimmer Meadow and 2048, played in Alpine Linux in your browser.
+- [vivliostyle-unkernel-demo](https://github.com/u1f992/vivliostyle-unkernel-demo) - Typesets PDFs with vivliostyle-cli's arm64 container image, in Node or the browser (README in Japanese).
 - [webrobot](https://github.com/ailab-kr/webrobot) - Drive LeRobot SO-101 arms from a browser tab with Linux, Python and LeRobot over Web Serial.
 - [XPilot](https://github.com/xpilot-org/xpilot-play) - Classic XPilot 4.5.5 in the browser.
 
 ## Playgrounds and interactive docs
 
 - [A Tour of Nix](https://github.com/nixcloud/tour_of_nix) - The interactive Nix tutorial, now evaluating every exercise with a real `nix-instantiate` ([site](https://nixcloud.io/tour/)).
+- [Coolify demo](https://github.com/ShadowArcanist/coolify-demo) - Coolify with PHP-FPM, nginx, PostgreSQL and Redis on Alpine in the visitor's browser, with no Docker in the guest.
 - [FinalCommander](https://github.com/matteobaccan/FinalCommander) - A Norton Commander-style file manager whose try-it page runs the real binary ([demo](https://matteobaccan.github.io/FinalCommander/)).
+- [gbraad-dotfiles](https://github.com/gbraad-dotfiles/unkernel) - Run the gbraad-dotfiles Debian and Fedora dev containers in a browser tab ([demo](http://dotfiles.gbraad.nl/unkernel)).
 - [heph](https://github.com/hephbuild/hephbuild.github.io) - The heph build tool's site, with a playground VM on unkernel ([site](https://hephbuild.github.io/)).
 - [Jovial](https://github.com/zthxxx/jovial) - A zsh theme whose playground is a real zsh on Alpine in your browser ([playground](https://jovial.zthxxx.me/)).
+- [MADS web demo](https://github.com/pbosetti/mads-demo-kernel) - A MADS v3 network of a broker, plugins and an X11 dashboard on Debian in the browser ([demo](https://pbosetti.github.io/mads-demo-kernel/)).
 - [Node-RED web preview](https://github.com/Steve-Mcl/node-red-web-preview) - Demo Node-RED feature branches in the browser.
 - [ordo](https://github.com/vrwarp/ordo) - A GitHub Pages demo that runs the real hub unmodified, resumed from a build-time snapshot.
-- [rustel-unkernel](https://github.com/tzfm/rustel-unkernel) - Runs rustel studio in a micro Linux VM ([demo](https://rustel-unkernel.vercel.app/)).
 - [Traefik docs playground](https://github.com/traefik-workshops/traefik-docs-playground) - Try Traefik's File, Docker and Kubernetes providers in the browser.
 - [try-pixi](https://github.com/benmoss/try-pixi) - Try conda-forge packages through pixi in a browser VM.
+- [Unboxed](https://github.com/lbeckman314/unboxed) - Try popular command-line tools and any GitHub repository in a Linux machine in your browser ([demo](https://liambeckman.com/unboxed/)).
 - [unkernel-node-red](https://github.com/utaani/unkernel-node-red) - Node-RED in your browser, with backup and restore for flows and installed nodes ([demo](https://utaani.github.io/unkernel-node-red/)).
+- [VTium demo](https://github.com/vtium/vtium-demo) - Try the vtium virtual-console terminal in a Debian image that boots straight into it ([demo](https://vtium.github.io/vtium-demo/)).
 - [x18n.nvim playground](https://github.com/kvoon3/x18n-nvim-playground) - A playground for a Neovim plugin.
 
 ## Learning
 
 - [Archive Zero](https://github.com/favzqn/archive-zero) - An interactive computing museum of five working Linux exhibits, with COBOL, SQL and X11.
 - [Browser-Linux-Lab](https://github.com/weepwood/Browser-Linux-Lab) - A Linux development environment and computer science lab, in Chinese ([site](https://weepwood.github.io/Browser-Linux-Lab/)).
+- [CPRG 217 web labs](https://github.com/sait-its/cprg-217-web-labs) - Five Python and Bash activities for a scripting course, on Debian in the student's browser.
 - [Edorax](https://github.com/devweekends/Edorax) - Project-based learning with shell labs in the browser ([site](https://www.edorax.com/)).
+- [ForgeLab](https://github.com/bruceblink/forgelab) - A local-first systems lab for editing, compiling and running Go experiments in a Linux guest, in Chinese ([site](https://lab.likanug.top)).
 - [Keating](https://github.com/Diogenesoftoronto/keating) - An autoteaching platform whose systems lessons, like file descriptors and page tables, run in a guest ([site](https://keating.help/)).
 - [learn-linux](https://github.com/GRCEngClub/learn-linux) - Learn Linux by collecting audit evidence, with hands-on drills ([site](https://grcengclub.github.io/learn-linux/)).
 - [lec-bash-lab](https://github.com/lec-org/lec-bash-lab) - 30 Bash exercises in a real in-browser shell, in Chinese ([site](https://lec-org.github.io/lec-bash-lab/)).
 - [Linux in the browser (Hebrew)](https://github.com/iftach-instinct/linux-in-browser) - A Linux terminal demo in Hebrew.
+- [LinuxLab](https://github.com/liron06/linuxlab) - An account-free Linux course in Dutch, with exercises and a playground on Debian in a Web Worker.
 - [LLM API exercises](https://github.com/workszop/linux-in-browser) - Beginner exercises on calling a language model API with curl and jq.
 - [ops-drill](https://github.com/fishandsheep/ops-drill) - Daily drills on real Linux production incidents, in Chinese.
 - [Python Workbench](https://github.com/johnmilley/python-workbench) - Real Python 3 on Linux in the browser, for a first programming course.
@@ -139,11 +161,13 @@ unkernel boots Linux to a shell in under a second, in a browser tab or from Node
 ## Networks and labs
 
 - [tabboard](https://github.com/zxyty/tabboard) - A bench of wired-together development boards: unkernel nodes, QEMU machines and microcontrollers.
+- [unbox](https://github.com/billywhizz/unbox) - Tiny Linux machines in browser tabs, connected peer to peer over WebRTC with WireGuard inside ([demo](https://billywhizz.io/unbox/)).
 - [unkernel-demo](https://github.com/Mike5153/unkernel-demo) - A multi-node Raft cluster with a visual chaos-engineering lab.
 - [unLAB](https://github.com/gregbell/unlab) - A network lab of several wired-together Linux machines in one tab ([site](http://unlab.run/)).
 
 ## Servers and the edge
 
+- [a computer made of pages](https://github.com/nyacg/computer-made-of-pages) - A Linux machine in one Cloudflare Durable Object whose 100 GB disk is 64 KiB pages in R2, forkable while it runs ([demo](https://pagedb-vm-disk.do-pool-lab.workers.dev)).
 - [computerplease.dev](https://github.com/southpolesteve/computerplease) - SSH into a persistent Alpine VM keyed to your SSH key, running in a Cloudflare Durable Object.
 - [dbsandbox](https://github.com/tsirysndr/dbsandbox) - Isolated PostgreSQL and MariaDB sandboxes with instant ZFS branches.
 - [DOOM on Durable Objects](https://github.com/ahmadaccino/doom-on-do) - DOOM on Cloudflare Durable Objects without a container.
@@ -158,6 +182,7 @@ unkernel boots Linux to a shell in under a second, in a browser tab or from Node
 
 ## Mobile
 
+- [DeskFleet Plus](https://github.com/LemonNekoGH/deskfleet-plus) - A mobile fork of DeskFleet that runs its daemon on the device, on iOS in unkernel's Debian under an embedded V8.
 - [InkShell](https://github.com/InkDOSHub/InkShell) - An offline Alpine terminal built for Safari on iPad and iPhone.
 - [Moshi sandbox](https://github.com/rjyo/moshi-sandbox) - The page, kernel and distro image behind the Moshi iOS app's on-device Linux sandbox.
 - [PocketLinux](https://github.com/ksc98/pocketlinux) - A 4-core ARM64 Linux VM app for iPhone and iPad.
@@ -167,14 +192,19 @@ unkernel boots Linux to a shell in under a second, in a browser tab or from Node
 ## Libraries and runtimes
 
 - [cryosleep](https://github.com/lukeed/cryosleep) - Freezes a running machine into an encrypted link and resumes it elsewhere, with device moves, shared sessions over WebRTC and a GitHub Action that gives each pull request a running machine ([demo](https://cryosleep.dev/)).
+- [ffl-js](https://github.com/nuwainfo/ffl-js) - A FastFileLink SDK for sharing files as peer-to-peer links, whose browser build runs the engine in an unkernel guest ([demo](https://ffl-js.fastfilelink.com/)).
 - [Jaunt](https://github.com/jauntsh/jaunt) - Checkpoint a running machine and resume it from a link in another tab, on another device or in the cloud ([demo](https://www.jaunt.sh/)).
 - [omarchy-canvas](https://github.com/CJavierSaldana/omarchy-canvas) - A reusable unkernel display component, shown running the Omarchy desktop.
 - [Roomette](https://github.com/adrianliechti/roomette) - Runs a Linux guest inside a Go process with no cgo, hypervisor or helper process (formerly go-unkernel).
+- [run-in-linux](https://github.com/tonylampada/run-in-linux) - Runs a command over a set of files in Linux, in Node or a browser tab, and returns stdout, stderr and the exit code.
+- [slicc-linux](https://github.com/ai-ecoverse/slicc-linux) - Runs aarch64 and x86-64 Linux programs from SLICC's shell in unkernel, with pipes, exit codes and Ctrl-C working as on Linux.
+- [ul](https://github.com/iammatthias/ul) - Serves a directory from Alpine on unkernel inside Node and opens it in a kiosk-mode browser ([site](https://ulstack.com)).
 - [unkernel_beam](https://github.com/benoitc/unkernel_beam) - Boots unkernel on erlang_wasm, the BEAM's WebAssembly runtime, with a terminal.
 - [unkernel-linux-react](https://github.com/sunwu51/unkernel-linux-react) - Linux as a React component, with OPFS persistence and Wisp networking.
 - [unkernel_native](https://github.com/arizkami/unkernel_native) - Runs the kernel natively on Windows with an SDL3 display.
 - [unkernel-rs](https://github.com/NJannasch/unkernel-rs) - A native Rust and Wasmtime host library, CLI, Python SDK and MCP server with CoW branching, port forwarding and VMI TLS inspection, with no Node, JSPI or KVM ([PyPI](https://pypi.org/project/unkernel-rs/), [crates.io](https://crates.io/crates/unkernel-rs)).
 - [Unkernel Shell SDK](https://github.com/r33drichards/unkernel-shell-sdk) - A Rust and UniFFI SDK for snapshotable Bash sessions.
+- [WebMachine](https://github.com/wirtualize/webmachine) - A pre-alpha browser virtualization platform whose first backend is unkernel, with process control, a persistent disk and audio.
 
 ## Kernels, images and GPU
 
@@ -182,11 +212,14 @@ unkernel boots Linux to a shell in under a second, in a browser tab or from Node
 - [eve-unkernel](https://github.com/zededa/eve-unkernel) - The unkernel kernel with EVE-K's config, for EVE-OS in the browser.
 - [freebsd-unkernel](https://github.com/stass/freebsd-unkernel) - The FreeBSD kernel in WebAssembly, running FreeBSD/arm64 user space on kwemu.
 - [linux-wasm-unk8s](https://github.com/gregbell/linux-wasm-unk8s) - A kernel with container cgroup controllers, for unk8s.
+- [NextraOS](https://github.com/TeamFlaxia/nextraos) - A Debian 13 aarch64 image with gcc and make for Flaxia Studio, built against a fork of unkernel, with a Chromium variant.
 - [pisco](https://github.com/Yhozen/pisco) - Runs amd64 containers in the browser through a binary lifter, on unkernel's user-mode network stack ([site](https://yhozen.github.io/pisco/)).
+- [psboot](https://github.com/eseiker/psboot) - A kexec boot menu for BLS entries and unified kernel images that also runs in unkernel, handing the picked entry to the host over vsock.
 - [unkernel-assets](https://github.com/tsirysndr/unkernel-assets) - Nightly wasm64 kernel builds (Linux with ZFS, NetBSD, FreeBSD, OpenBSD), each boot-tested.
 - [unkernel-kernels](https://github.com/johnhenry/unkernel-kernels) - Kernels rebuilt with bridge networking, BPF, cgroup controllers and netfilter, with the build recipe.
 - [venus-webgpu](https://github.com/Octember/venus-webgpu) - Vulkan (Venus) on WebGPU, with an unkernel GPU transport.
 - [wisp-wt](https://github.com/Octember/wisp-wt) - Wisp over WebTransport, with a Rust relay, an unkernel adapter and a head-of-line blocking benchmark.
+- [xnu-unkernel](https://github.com/LakoMoor/xnu-unkernel) - Apple's XNU kernel compiled to WebAssembly, running Darwin/arm64 programs on kwemu in Node or the browser ([demo](https://lakomoor.github.io/xnu-unkernel/)).
 
 ## Forks
 
@@ -195,6 +228,7 @@ unkernel boots Linux to a shell in under a second, in a browser tab or from Node
 - [JeremySu0818/unkernel](https://github.com/JeremySu0818/unkernel/tree/x64-main) - A native x86-64 and i386 frontend for kwemu with direct x86-to-Wasm JIT.
 - [MatiasHiltunen/unkernel](https://github.com/MatiasHiltunen/unkernel) - An Android-focused fork.
 - [semistrict/unkernel](https://github.com/semistrict/unkernel) - JIT and paravirtualization optimization branches.
+- [zyx-tw/cabin](https://github.com/zyx-tw/cabin) - Adds the kernel parts unkernel leaves out, for Docker, k3s and systemd in Node or the browser.
 
 ## Personal sites
 
